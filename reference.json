@@ -1,0 +1,22 @@
+{
+  "census_ambiguous_excluded": {
+    "count": 220,
+    "denominator": null
+  },
+  "census_nonconsulting": {
+    "count": 14310,
+    "denominator": 14526
+  },
+  "validation_cancel_aware": {
+    "count": 11,
+    "denominator": 20
+  },
+  "validation_combined": {
+    "count": 31,
+    "denominator": 40
+  },
+  "validation_not_aware": {
+    "count": 20,
+    "denominator": 20
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "census": {
+    "class_counts": {
+      "ambiguous": 220,
+      "cancel_aware": 216,
+      "not_aware": 14229,
+      "signal_read_only": 81
+    },
+    "with_handlers": 14746
+  },
+  "schema": 1,
+  "validation": [
+    {
+      "id": "cancel_aware",
+      "matching": 11,
+      "packages": 20
+    },
+    {
+      "id": "not_aware",
+      "matching": 20,
+      "packages": 20
+    }
+  ]
+}
